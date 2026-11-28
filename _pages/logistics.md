@@ -77,8 +77,11 @@ The final project will be completed in groups of up to four students. It will in
 
 ### Extra Credit
 
-Students can volunteer to write lecture notes for a class session. Notes must be clear, comprehensive, and well-organized. Approved notes will earn up to 2% extra credit. See [here](https://github.com/AdaptInfer/dgm-fall-2026/blob/master/_posts/README.md) for details on how to submit.
+Students can earn up to 5% extra credit for lecture notes:
 
-An additional 1% may be earned by submitting improvements to previously-posted lecture notes.
+- **New notes (2%, once):** volunteer to write lecture notes from scratch for one class session. Notes must be clear, comprehensive, and well-organized; approved notes earn 2%.
+- **Improvements (1% each, up to 3 times):** submit a substantial improvement to lecture notes someone else has already posted.
+
+See [here](https://github.com/AdaptInfer/dgm-fall-2026/blob/main/_posts/README.md) for details on how to submit.
 
 ---
