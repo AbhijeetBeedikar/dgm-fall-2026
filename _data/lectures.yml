@@ -251,7 +251,7 @@
 - date: 12/8
   lecturer: Prof. Lengerich
   title: <strong>Review & Open Directions</strong>
-  slides: # TODO: upload Lecture_23 (review) PDF exported from PowerPoint
+  slides: "/dgm-fall-2026/assets/lectures/Lecture_23_Review.pdf"
   notes:
   logistics: Project final report due Tue 12/8
 
